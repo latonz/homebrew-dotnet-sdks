@@ -1,17 +1,17 @@
 cask "dotnet-sdk-11-0" do
-    version "11.0.100-rc.3.26522.148,11.0.0-rc.3"
+    version "11.0.100,11.0.0"
     
     if Hardware::CPU.intel?
         url "https://builds.dotnet.microsoft.com/dotnet/Sdk/#{version.before_comma}/dotnet-sdk-#{version.before_comma}-osx-x64.pkg"
-        sha256 "F16037A9CADDC2C1731B62B6648A4377DCD11487356680CCE4ED4B323A5B4708"
-        pkg "dotnet-sdk-11.0.100-rc.3.26522.148-osx-x64.pkg"
+        sha256 "7E8C004395D7E7944AEAF22527DDFAD37692E801A694D94DDA3932BF321BE488"
+        pkg "dotnet-sdk-11.0.100-osx-x64.pkg"
     else
         url "https://builds.dotnet.microsoft.com/dotnet/Sdk/#{version.before_comma}/dotnet-sdk-#{version.before_comma}-osx-arm64.pkg"
-        sha256 "87422304AA5911A703AE784746579DF74020C621665FC5C4EF937161D6C5147D"
-        pkg "dotnet-sdk-11.0.100-rc.3.26522.148-osx-arm64.pkg"
+        sha256 "96B96A7D7EC00B2397D575FFA7ACFE685D7261FE2A2719D80131E5F8003DEAF9"
+        pkg "dotnet-sdk-11.0.100-osx-arm64.pkg"
     end
 
-    name ".NET SDK 11.0.100-rc.3.26522.148,11.0.0-rc.3"
+    name ".NET SDK 11.0.100,11.0.0"
     desc "Developer platform"
     homepage "https://www.microsoft.com/net/core#macos"
 
